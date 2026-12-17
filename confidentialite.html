@@ -18,45 +18,52 @@
 </nav>
 
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated: November 20, 2026</p>
+<p class="muted">Last updated: December 17, 2026</p>
 
-<h2>1. YouTube API Services</h2>
-<p>Clipping4Gaming uses the <strong>YouTube API Services</strong> to upload videos to YouTube. By using Clipping4Gaming,
-you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
-Google's handling of your data is described in the
-<a href="https://policies.google.com/privacy">Google Privacy Policy</a> (https://policies.google.com/privacy).</p>
+<h2>1. YouTube &amp; TikTok API Services</h2>
+<p>Clipping4Gaming uses the <strong>YouTube API Services</strong> and the <strong>TikTok Content Posting API</strong>
+to upload videos to your own accounts. By using Clipping4Gaming, you agree to be bound by the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
+<a href="https://www.tiktok.com/legal/terms-of-service">TikTok Terms of Service</a>.
+Google's and TikTok's handling of your data is described in the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a> (https://policies.google.com/privacy) and the
+<a href="https://www.tiktok.com/legal/privacy-policy">TikTok Privacy Policy</a>.</p>
 
 <h2>2. Information we access</h2>
-<p>When you sign in with Google, Clipping4Gaming requests a single permission:
-<code>https://www.googleapis.com/auth/youtube.upload</code>. It is used only to upload videos that you have reviewed
-and approved to your own YouTube channel. Clipping4Gaming does not read your e-mail, contacts, files, watch history,
-comments, subscribers or any other data from your Google or YouTube account.</p>
+<ul>
+  <li><strong>Google / YouTube:</strong> Clipping4Gaming requests a single permission:
+      <code>https://www.googleapis.com/auth/youtube.upload</code>, used only to upload approved clips to your own YouTube channel.</li>
+  <li><strong>TikTok:</strong> Clipping4Gaming requests only <code>video.upload</code> (and <code>video.publish</code> if direct posting is enabled),
+      used strictly to send vertical clips to your own TikTok drafts or profile.</li>
+</ul>
+<p>Clipping4Gaming does not read your e-mail, contacts, private messages, watch history, comments or followers.</p>
 
 <h2>3. How information is used and stored</h2>
 <ul>
-  <li>The OAuth access token issued by Google is stored only on the computer where Clipping4Gaming is installed
-      (file <code>youtube_token.json</code>).</li>
+  <li>OAuth access and refresh tokens are stored only locally on the computer where Clipping4Gaming is installed
+      (files <code>youtube_token.json</code> and <code>tiktok_token.json</code>).</li>
   <li>Videos, titles and descriptions are created and stored locally on that computer before upload.</li>
-  <li>No data is sent to any server other than Google's YouTube API.</li>
+  <li>No personal data is sent to any external server other than the official Google/YouTube and TikTok APIs.</li>
 </ul>
 
 <h2>4. Sharing of information</h2>
 <p>Clipping4Gaming does not sell, rent or share any user information with internal or external third parties.
-Uploaded videos are published on YouTube according to the visibility you choose.</p>
+Uploaded videos are saved as drafts or published according to the visibility you choose.</p>
 
 <h2>5. Cookies</h2>
 <p>Clipping4Gaming is a desktop tool. It does not place, access or recognize cookies or similar technologies
 on your device or browser. This website does not use cookies.</p>
 
 <h2>6. Revoking access</h2>
-<p>You can revoke Clipping4Gaming's access to your Google account at any time from the Google security settings page:
-<a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.</p>
+<p>You can revoke Clipping4Gaming's access at any time from
+<a href="https://security.google.com/settings/security/permissions">Google security settings</a>
+and from TikTok app settings (Security &amp; permissions &rarr; Apps and services permissions).</p>
 
 <h2>7. Data deletion</h2>
-<p>You can delete all locally stored data at any time by deleting the <code>youtube_token.json</code> file and the
-<code>queue</code> folder on your computer. If you revoke access, Clipping4Gaming can no longer use the token.
-Clipping4Gaming does not keep any copy of your data elsewhere. For any request, contact us at the address below;
-we answer within 7 days and delete any data we might hold within 30 days.</p>
+<p>You can delete all locally stored data at any time by deleting <code>youtube_token.json</code>,
+<code>tiktok_token.json</code> and the <code>queue</code> folder on your computer. Clipping4Gaming does not keep
+any copy of your data elsewhere. For any request, contact us at the address below; we answer within 7 days and delete
+any data we might hold within 30 days.</p>
 
 <h2>8. Contact</h2>
 <p><a href="mailto:clipping14gaming@gmail.com">clipping14gaming@gmail.com</a></p>
